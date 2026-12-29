@@ -1,0 +1,17 @@
+{
+  "name": "solieum-rpc-probe",
+  "version": "0.1.0",
+  "description": "Zero-dependency Solana L2 / Solieum testnet JSON-RPC stress-tester, latency profiler, and HTML report generator.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "solieum-rpc-probe": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
